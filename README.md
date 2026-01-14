@@ -1,3 +1,7 @@
+Code triển khai tiểu luận môn học "Khai thác Dữ liệu và Ứng dụng"
+
+"Xây dựng và so sánh mô hình học máy phát hiện gian lận giao dịch tài bằng XGBOOST và LSMT"
+
 •	Giai đoạn 1: Chuẩn bị và tiền xử lý dữ liệu: Bộ dữ liệu được sử dụng trong nghiên cứu là Kaggle Credit Card Fraud Detection. Thách thức lớn nhất tại đây là sự mất cân bằng dữ liệu rất lớn (tỷ lệ gian lận chỉ 0.172%). Do đó, trọng tâm của giai đoạn này là áp dụng kỹ thuật SMOTE để tái cấu trúc không gian dữ liệu, đảm bảo mô hình không bị thiên lệch về phía các giao dịch hợp lệ. Bên cạnh đó, các bước chuẩn hóa cho biến số Amount và Time cũng được thực hiện để tối ưu hóa khả năng hội tụ của thuật toán.
 
 •	Giai đoạn 2: Nghiên cứu thiết kế hai luồng thực nghiệm chuyên sâu nhằm đánh giá và phân tích hiệu suất giữa các phương pháp tiếp cận khác nhau:
